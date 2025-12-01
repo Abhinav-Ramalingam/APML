@@ -1,2 +1,2 @@
 # APML
-Assignments of Advanced Probabilistic ML Course - offered by Uppsala University
+Assignments and Project of Advanced Probabilistic ML Course - offered by Uppsala University
